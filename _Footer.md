@@ -1,0 +1,1 @@
+This project is in no way affiliated with or sponsored by Snap inc. or any of its subsidiaries. This project has received no funding from the University of Adelaide.
